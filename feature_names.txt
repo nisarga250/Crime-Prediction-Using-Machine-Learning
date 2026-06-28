@@ -1,0 +1,14 @@
+Victim Age
+Police Deployed
+Reported_Hour
+Reported_DayOfWeek
+Reported_Month
+Occurrence_Hour
+Occurrence_DayOfWeek
+Occurrence_Month
+Reporting_Delay_Hours
+City_encoded
+Victim Gender_encoded
+Weapon Used_encoded
+Crime Domain_encoded
+Case Closed_encoded
